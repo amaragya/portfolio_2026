@@ -1,5 +1,7 @@
 # Commerce Distribution & Financial Synchronization System Architecture
 
+> 💡 **Professional Project Note:** This repository showcases the system architecture and core components designed, implemented, and maintained by me during my professional tenure. It represents a production-grade system optimized for real-world cost constraints and high-throughput scalability. Sensitive configuration keys and proprietary company identifiers have been abstracted to comply with security standards.
+
 ## Overview
 The Commerce Distribution System is an enterprise-grade order, inventory, and financial integration platform. It orchestrates bidirectional data flows between fragmented marketplace systems, third-party logistics (3PL) warehouse partners, and legacy accounting backends. 
 
